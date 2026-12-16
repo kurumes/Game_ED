@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://bwche0pfsjpil" path="res://stages/stage_junko_manager.gd" id="4_lugph"]
 [ext_resource type="PackedScene" uid="uid://dcmd6bnw440v4" path="res://menu/game_over.tscn" id="6_p7cgj"]
 [ext_resource type="PackedScene" uid="uid://cstwtj5e1ogrx" path="res://menu/stage_clear.tscn" id="7_43q35"]
-[ext_resource type="Texture2D" uid="uid://cp2h8nc4bo670" path="res://assets/life_counter.png" id="8_1fhdr"]
+[ext_resource type="Texture2D" uid="uid://djaxy1gjmhw8n" path="res://assets/ship_life.png" id="8_6oaam"]
 [ext_resource type="PackedScene" uid="uid://65nnxen5d4ue" path="res://enemies/boss.tscn" id="9_lugph"]
 
 [node name="stage_1" type="Node2D" unique_id=2062796819]
@@ -43,7 +43,7 @@ theme_override_constants/separation = 1
 custom_minimum_size = Vector2(10, 10)
 custom_maximum_size = Vector2(10, 10)
 layout_mode = 2
-texture = ExtResource("8_1fhdr")
+texture = ExtResource("8_6oaam")
 expand_mode = 1
 stretch_mode = 5
 
@@ -51,7 +51,7 @@ stretch_mode = 5
 custom_minimum_size = Vector2(10, 10)
 custom_maximum_size = Vector2(10, 10)
 layout_mode = 2
-texture = ExtResource("8_1fhdr")
+texture = ExtResource("8_6oaam")
 expand_mode = 1
 stretch_mode = 5
 

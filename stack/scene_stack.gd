@@ -1,11 +1,26 @@
-extends Node
+class_name ScreenStack
+extends RefCounted
 
+var stack: Array[String] = []
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+func push(screen: String) -> void:
+	stack.push_back(screen)
 
+func pop() -> String:
+	if (stack.is_empty()):
+		return ""
+	return stack.pop_back()
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func peek() -> String:
+	if (stack.is_empty()):
+		return ""
+	return stack.back()
+
+func is_empty() -> bool:
+	return stack.is_empty()
+
+func clear() -> void:
+	stack.clear()
+
+func size() -> int:
+	return stack.size()
