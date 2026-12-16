@@ -8,10 +8,11 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	hide()
 
+func show_stage_clear() -> void:
+	GlobalManager.push_screen("stage_clear")
+	show()
+	get_tree().paused = true
+
 func _on_next_stage_button_pressed() -> void:
-	if (GlobalManager.practice == true):
-		get_tree().call_deferred(
-		"change_scene_to_file",
-		"res://menu/main_menu.tscn"
-		)
-	else: GlobalManager.next_stage()
+	GlobalManager.pop_screen()
+	GlobalManager.next_stage()

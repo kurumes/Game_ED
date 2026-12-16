@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://b8pqrtxkqw7cm" path="res://menu/game_over.gd" id="1_641x1"]
 
 [sub_resource type="SystemFont" id="SystemFont_641x1"]
+subpixel_positioning = 0
 
 [node name="GameOver" type="Popup" unique_id=272391852]
 transparent_bg = true

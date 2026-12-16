@@ -10,6 +10,10 @@ func _ready() -> void:
 	GlobalManager.practice = false
 	GlobalManager.current_stage = 0
 	GlobalManager.start_frame = 0
+	
+	GlobalManager.clear_screen()
+	GlobalManager.push_screen("main_menu")
+	
 	start_button.grab_focus.call_deferred()
 	fastExit = 0
 
@@ -29,4 +33,5 @@ func _on_exit_button_pressed() -> void:
 	get_tree().quit()
 	
 func _on_start_button_pressed() -> void:
+	GlobalManager.push_screen("stage_1")
 	get_tree().change_scene_to_file("res://stages/stage_1.tscn")
